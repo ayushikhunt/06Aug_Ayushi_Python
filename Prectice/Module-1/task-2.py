@@ -19,3 +19,10 @@ elif pr>40:
 else:
    print("Fail!")
 
+
+
+
+
+
+   
+
