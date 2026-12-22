@@ -18,11 +18,3 @@ elif pr>40:
    print("Grade: C")
 else:
    print("Fail!")
-
-
-
-
-
-
-   
-
