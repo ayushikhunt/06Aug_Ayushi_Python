@@ -1,0 +1,7 @@
+n=int(input("Entre Any Number:"))
+i=1
+
+while i<=10:
+   a=n*i
+   print(f"{n} * {i} = {a}")
+   i+=1
